@@ -1,11 +1,11 @@
 send
-passive
-decode
-bpa
-receive
 eid_str
+random_bundles
+decode
 active
 streaming
-eid_pattern_str
+bpa
+receive
 eid_cbor
-random_bundles
+eid_pattern_str
+passive
