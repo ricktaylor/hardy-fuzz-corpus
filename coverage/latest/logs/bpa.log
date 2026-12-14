@@ -2,34 +2,71 @@ WARNING: Failed to find function "__sanitizer_acquire_crash_state".
 WARNING: Failed to find function "__sanitizer_print_stack_trace".
 WARNING: Failed to find function "__sanitizer_set_death_callback".
 INFO: Running with entropic power schedule (0xFF, 100).
-INFO: Seed: 749701145
-MERGE-OUTER: 791 files, 0 in the initial corpus, 0 processed earlier
+INFO: Seed: 1453022469
+MERGE-OUTER: 780 files, 0 in the initial corpus, 0 processed earlier
 MERGE-OUTER: attempt 1
 WARNING: Failed to find function "__sanitizer_acquire_crash_state".
 WARNING: Failed to find function "__sanitizer_print_stack_trace".
 WARNING: Failed to find function "__sanitizer_set_death_callback".
 INFO: Running with entropic power schedule (0xFF, 100).
-INFO: Seed: 749713908
+INFO: Seed: 1453039143
 INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 1048576 bytes
-MERGE-INNER: using the control file '/tmp/libFuzzerTemp.Merge689.txt'
-MERGE-INNER: 791 total files; 0 processed earlier; will process 791 files now
-[2m2026-12-13T04:15:25.456592Z[0m [33m WARN[0m [2mhardy_bpa::storage::bundle_mem[0m[2m:[0m Using in-memory bundle storage (capacity 1048576 bytes): stored bundles will NOT survive a restart
-[2m2026-12-13T04:15:25.456645Z[0m [33m WARN[0m [2mhardy_bpa::storage::metadata_mem[0m[2m:[0m Using in-memory metadata storage (max 256 bundles): bundle metadata will NOT survive a restart
-[2m2026-12-13T04:15:25.456728Z[0m [33m WARN[0m [2mhardy_bpa::dispatcher[0m[2m:[0m Bundle status reports are enabled
-[2m2026-12-13T04:15:25.457225Z[0m [32m INFO[0m [2mhardy_bpa::cla::registry[0m[2m:[0m Registered CLA: fuzz
-[2m2026-12-13T04:15:25.457332Z[0m [32m INFO[0m [2mhardy_bpa::routing::rib[0m[2m:[0m Registered new routing agent: fuzz
-#1	pulse  exec/s: 0 rss: 40Mb
+MERGE-INNER: using the control file '/tmp/libFuzzerTemp.Merge688.txt'
+MERGE-INNER: 780 total files; 0 processed earlier; will process 780 files now
+[2m2026-12-14T04:18:48.128543Z[0m [33m WARN[0m [2mhardy_bpa::storage::bundle_mem[0m[2m:[0m Using in-memory bundle storage (capacity 1048576 bytes): stored bundles will NOT survive a restart
+[2m2026-12-14T04:18:48.128585Z[0m [33m WARN[0m [2mhardy_bpa::storage::metadata_mem[0m[2m:[0m Using in-memory metadata storage (max 256 bundles): bundle metadata will NOT survive a restart
+[2m2026-12-14T04:18:48.128661Z[0m [33m WARN[0m [2mhardy_bpa::dispatcher[0m[2m:[0m Bundle status reports are enabled
+[2m2026-12-14T04:18:48.129163Z[0m [32m INFO[0m [2mhardy_bpa::cla::registry[0m[2m:[0m Registered CLA: fuzz
+[2m2026-12-14T04:18:48.129339Z[0m [32m INFO[0m [2mhardy_bpa::routing::rib[0m[2m:[0m Registered new routing agent: fuzz
+#1	pulse  exec/s: 0 rss: 41Mb
 #2	pulse  exec/s: 0 rss: 41Mb
 #4	pulse  exec/s: 0 rss: 41Mb
 #8	pulse  exec/s: 0 rss: 41Mb
 #16	pulse  exec/s: 0 rss: 41Mb
 #32	pulse  exec/s: 0 rss: 41Mb
 #64	pulse  exec/s: 0 rss: 41Mb
-#128	pulse  exec/s: 0 rss: 41Mb
+#128	pulse  exec/s: 0 rss: 42Mb
 #256	pulse  exec/s: 0 rss: 42Mb
-#512	pulse  exec/s: 0 rss: 42Mb
-#791	DONE   exec/s: 0 rss: 43Mb
-MERGE-OUTER: successful in 1 attempt(s)
-MERGE-OUTER: the control file has 84452 bytes
+[2m2026-12-14T04:18:48.191035Z[0m [31mERROR[0m [2mexpect[0m[2m:[0m /src/hardy/bpa/src/dispatcher/forward.rs:272:14: The per-hop rewrite's bytes do not decode: InvalidField { field: "primary block", source: NotCanonical }
+
+thread 'tokio-rt-worker' (706) panicked at /src/hardy/bpa/src/dispatcher/forward.rs:272:14:
+The per-hop rewrite's bytes do not decode: InvalidField { field: "primary block", source: NotCanonical }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+==692== ERROR: libFuzzer: deadly signal
+NOTE: libFuzzer has rudimentary signal handlers.
+      Combine libFuzzer with AddressSanitizer or similar for better crash reports.
+SUMMARY: libFuzzer: deadly signal
+MS: 0 ; base unit: 0000000000000000000000000000000000000000
+0x0,0x8d,0x3d,0x56,0x25,0x9f,0xc7,0x95,0x8f,0x7,0x95,0x3,0x45,0x12,0x5b,0x9f,0x1,0x4,0xff,0x41,0x41,0x9f,0x21,0xff,0x1,0x9f,0x8f,0x2,0xc7,0x95,0x8f,0x7,0x95,0x3,0x45,0x12,0x5b,0x9f,0x1,0x4,0x27,0x27,0x27,0x27,0x27,0x27,0x61,0x41,0x61,0x61,0x61,0x61,
+\000\204?_\205\237'\217\307\007\217\007E\002\335\237\217\002\177\177\177aaaaa(\377\377\377\377\377\377\377\377\377\377a\203aa\377\357\000\217\357o\377\342\307%\307
+artifact_prefix='./'; Test unit written to ./crash-09a7881c07f24c9194ac3d7beeb003f8c214f636
+Base64: W5A9oyWfxZ/tB48HKwJbnwEFncUFn8XFn/Ghx7m5uT25ublbkFPHx8d/7wCP72//4sclxw==
+MERGE-OUTER: attempt 2
+WARNING: Failed to find function "__sanitizer_acquire_crash_state".
+WARNING: Failed to find function "__sanitizer_print_stack_trace".
+WARNING: Failed to find function "__sanitizer_set_death_callback".
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 1453120270
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 1048576 bytes
+MERGE-INNER: using the control file '/tmp/libFuzzerTemp.Merge688.txt'
+MERGE-INNER: '/github/workspace/cifuzz-corpus/bpa/42fd99207fb307546ab647f7b33ab9613afee88a' caused a failure at the previous merge step
+MERGE-INNER: 780 total files; 483 processed earlier; will process 297 files now
+[2m2026-12-14T04:18:48.207216Z[0m [33m WARN[0m [2mhardy_bpa::storage::bundle_mem[0m[2m:[0m Using in-memory bundle storage (capacity 1048576 bytes): stored bundles will NOT survive a restart
+[2m2026-12-14T04:18:48.207269Z[0m [33m WARN[0m [2mhardy_bpa::storage::metadata_mem[0m[2m:[0m Using in-memory metadata storage (max 256 bundles): bundle metadata will NOT survive a restart
+[2m2026-12-14T04:18:48.207351Z[0m [33m WARN[0m [2mhardy_bpa::dispatcher[0m[2m:[0m Bundle status reports are enabled
+[2m2026-12-14T04:18:48.207938Z[0m [32m INFO[0m [2mhardy_bpa::cla::registry[0m[2m:[0m Registered CLA: fuzz
+[2m2026-12-14T04:18:48.208067Z[0m [32m INFO[0m [2mhardy_bpa::routing::rib[0m[2m:[0m Registered new routing agent: fuzz
+#1	pulse  exec/s: 0 rss: 41Mb
+#2	pulse  exec/s: 0 rss: 41Mb
+#4	pulse  exec/s: 0 rss: 41Mb
+#8	pulse  exec/s: 0 rss: 41Mb
+#16	pulse  exec/s: 0 rss: 42Mb
+#32	pulse  exec/s: 0 rss: 42Mb
+#64	pulse  exec/s: 0 rss: 42Mb
+#128	pulse  exec/s: 0 rss: 43Mb
+#256	pulse  exec/s: 0 rss: 43Mb
+#297	DONE   exec/s: 0 rss: 43Mb
+MERGE-OUTER: successful in 2 attempt(s)
+MERGE-OUTER: the control file has 83232 bytes
 MERGE-OUTER: consumed 0Mb (28Mb rss) to parse the control file
 MERGE-OUTER: 0 new files with 0 new features added; 0 new coverage edges
